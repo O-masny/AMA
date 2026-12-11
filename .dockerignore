@@ -9,3 +9,5 @@ storage/framework/views/*
 !storage/app/.gitignore
 !storage/framework/.gitignore
 !storage/logs/.gitignore
+.env.*
+!.env.example
